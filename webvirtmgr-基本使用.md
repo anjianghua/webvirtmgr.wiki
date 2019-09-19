@@ -4,5 +4,3 @@
 ```bash
 [root@kvm ~]# mkdir /ISO
 ```
-
-![](https://raw.githubusercontent.com/wiki/anjianghua/webvirtmgr/images/a.png)
